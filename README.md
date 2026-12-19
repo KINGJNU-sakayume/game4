@@ -14,6 +14,15 @@
 - 판정 160여 개(흰색/빨간색), 패시브 판정 100여 개, 사고 25개, 과제 25개
 - 사흘 밤과 나흘째 새벽, 여섯 가지 결말(+ 죽음), 인물별 에필로그
 
+## 시작 안내 · Quick start
+
+첫 대화에서는 내면의 목소리가 제시하는 단서를 따라가 보세요. 대사와 판정이 어떻게 이어지는지 보려면 콘텐츠부터 살펴보세요.
+
+Investigate a port city through dialogue and skill checks. Follow the detective’s inner voices for clues, or browse the story content to trace a scene.
+
+- 관련 파일 · Explore — [`content`](content)
+- 빌드 · Build — `npm run build`
+
 ## 플레이하기
 
 **웹에서:** https://kingjnu-sakayume.github.io/game4/ (GitHub Pages)
